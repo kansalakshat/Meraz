@@ -12,6 +12,7 @@ Next.js (App Router) · TypeScript · Tailwind CSS v4 · GSAP ScrollTrigger · L
 npm install
 npm run dev     # http://localhost:3000
 npm run build   # production build
+npm start       # serve the production build
 ```
 
 ## Deploy
